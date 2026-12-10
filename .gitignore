@@ -1,0 +1,8 @@
+.env
+node_modules/
+frontend/dist/
+backend/data/store.json
+backend/data/*.tmp
+backend/uploads/*
+!backend/uploads/.gitkeep
+*.log
